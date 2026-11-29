@@ -82,8 +82,8 @@
             "id": 258359120,
             "language": "Makefile",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T11:22:22Z",
-            "open_issues": 12,
+            "last_commit": "2026-11-29T10:44:29Z",
+            "open_issues": 6,
             "owner": "pulumiverse",
             "repo": "pulumi-scaleway",
             "stars": 49,
@@ -451,11 +451,11 @@
             "id": 116817549,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T11:06:49Z",
-            "open_issues": 386,
+            "last_commit": "2026-11-28T21:02:00Z",
+            "open_issues": 389,
             "owner": "webiny",
             "repo": "webiny-js",
-            "stars": 8061,
+            "stars": 8060,
             "topics": [
               "ai-assisted-development",
               "aws",
@@ -695,7 +695,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:14:20.246Z",
+    "last_updated": "2026-11-29T13:32:19.032Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of resources on Pulumi",
